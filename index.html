@@ -1,0 +1,1122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>VR Educator | B.Sc Nursing & NORCET MCQ'S</title>
+
+    <meta name="description"
+          content="VR Educator - B.Sc Nursing Notes, NORCET MCQ'S, Nursing Study Material and Exam Updates.">
+
+    <meta name="keywords"
+          content="VR Educator, BSc Nursing, NORCET MCQ, Nursing Notes, Nursing MCQ, NORCET">
+
+    <meta name="author" content="VR Educator">
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #f5f8ff;
+            color: #172033;
+            line-height: 1.6;
+        }
+
+        /* NAVBAR */
+
+        header {
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            background: #ffffff;
+            box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+        }
+
+        .navbar {
+            max-width: 1200px;
+            margin: auto;
+            padding: 14px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 45px;
+            height: 45px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, #1565c0, #00a8e8);
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 17px;
+            box-shadow: 0 5px 15px rgba(21,101,192,0.3);
+        }
+
+        .logo-text {
+            font-size: 22px;
+            font-weight: 800;
+            color: #1565c0;
+        }
+
+        .logo-text span {
+            color: #00a8e8;
+        }
+
+        nav {
+            display: flex;
+            gap: 22px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #263238;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #1565c0;
+        }
+
+        .menu-btn {
+            display: none;
+            font-size: 27px;
+            cursor: pointer;
+            color: #1565c0;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 620px;
+            display: flex;
+            align-items: center;
+            background:
+                radial-gradient(circle at 10% 20%, rgba(0,168,232,0.15), transparent 30%),
+                radial-gradient(circle at 90% 80%, rgba(21,101,192,0.15), transparent 30%),
+                #eef6ff;
+        }
+
+        .hero-container {
+            width: 92%;
+            max-width: 1200px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 40px;
+            align-items: center;
+        }
+
+        .hero-content h1 {
+            font-size: clamp(38px, 6vw, 70px);
+            line-height: 1.05;
+            margin-bottom: 20px;
+            color: #102a43;
+        }
+
+        .hero-content h1 span {
+            color: #1565c0;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            color: #52616b;
+            max-width: 650px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 13px 23px;
+            border-radius: 10px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-primary {
+            background: #1565c0;
+            color: white;
+            box-shadow: 0 8px 20px rgba(21,101,192,0.25);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-3px);
+            background: #0d47a1;
+        }
+
+        .btn-secondary {
+            background: white;
+            color: #1565c0;
+            border: 2px solid #1565c0;
+        }
+
+        .btn-secondary:hover {
+            background: #1565c0;
+            color: white;
+        }
+
+        .hero-card {
+            background: white;
+            border-radius: 25px;
+            padding: 35px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.10);
+            text-align: center;
+        }
+
+        .hero-card-icon {
+            font-size: 75px;
+            margin-bottom: 15px;
+        }
+
+        .hero-card h2 {
+            color: #1565c0;
+            margin-bottom: 10px;
+        }
+
+        .hero-card p {
+            color: #657786;
+        }
+
+        /* SECTION */
+
+        section {
+            padding: 75px 20px;
+        }
+
+        .section-container {
+            max-width: 1200px;
+            margin: auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 45px;
+        }
+
+        .section-title h2 {
+            font-size: 36px;
+            color: #102a43;
+            margin-bottom: 8px;
+        }
+
+        .section-title p {
+            color: #718096;
+        }
+
+        /* CARDS */
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px 24px;
+            border-radius: 18px;
+            text-align: center;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.07);
+            transition: 0.3s;
+            border: 1px solid #edf2f7;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 18px 35px rgba(0,0,0,0.12);
+        }
+
+        .card-icon {
+            width: 70px;
+            height: 70px;
+            margin: auto auto 18px;
+            border-radius: 18px;
+            background: #e8f3ff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 35px;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1565c0;
+        }
+
+        .card p {
+            color: #667085;
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .card-btn {
+            display: inline-block;
+            text-decoration: none;
+            padding: 9px 17px;
+            background: #1565c0;
+            color: white;
+            border-radius: 8px;
+            font-size: 14px;
+            font-weight: bold;
+        }
+
+        /* MCQ SECTION */
+
+        .mcq-section {
+            background: #102a43;
+            color: white;
+        }
+
+        .mcq-section .section-title h2 {
+            color: white;
+        }
+
+        .mcq-section .section-title p {
+            color: #cbd5e1;
+        }
+
+        .mcq-box {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            color: #172033;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 20px 45px rgba(0,0,0,0.2);
+        }
+
+        .question {
+            font-size: 19px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .option {
+            padding: 13px 15px;
+            border: 1px solid #dbe4ee;
+            border-radius: 10px;
+            margin-bottom: 10px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .option:hover {
+            background: #eaf4ff;
+            border-color: #1565c0;
+        }
+
+        .mcq-note {
+            margin-top: 20px;
+            font-size: 13px;
+            color: #718096;
+        }
+
+        /* UPDATES */
+
+        .updates {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .update {
+            background: white;
+            padding: 22px;
+            border-radius: 15px;
+            border-left: 5px solid #1565c0;
+            box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+        }
+
+        .update h3 {
+            margin-bottom: 7px;
+            color: #1565c0;
+        }
+
+        .update p {
+            color: #667085;
+        }
+
+        /* ABOUT */
+
+        .about {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 45px;
+            align-items: center;
+        }
+
+        .about-text h2 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        .about-text p {
+            color: #667085;
+            margin-bottom: 15px;
+        }
+
+        .about-box {
+            background: linear-gradient(135deg, #1565c0, #00a8e8);
+            color: white;
+            padding: 40px;
+            border-radius: 25px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(21,101,192,0.25);
+        }
+
+        .about-box h3 {
+            font-size: 32px;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+
+        .contact-box {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 35px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .contact-box p {
+            color: #667085;
+            margin-bottom: 20px;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #0b1f33;
+            color: white;
+            padding: 40px 20px 20px;
+            text-align: center;
+        }
+
+        .footer-logo {
+            font-size: 27px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        .footer-logo span {
+            color: #00a8e8;
+        }
+
+        footer p {
+            color: #b7c5d3;
+            font-size: 14px;
+        }
+
+        .copyright {
+            margin-top: 25px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+
+        /* MOBILE */
+
+        @media (max-width: 850px) {
+
+            nav {
+                display: none;
+                position: absolute;
+                top: 73px;
+                left: 0;
+                width: 100%;
+                background: white;
+                flex-direction: column;
+                padding: 20px;
+                box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            .hero-container {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .hero-content p {
+                margin-left: auto;
+                margin-right: auto;
+            }
+
+            .hero-buttons {
+                justify-content: center;
+            }
+
+            .cards {
+                grid-template-columns: 1fr 1fr;
+            }
+
+            .about {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 550px) {
+
+            .navbar {
+                padding: 12px 15px;
+            }
+
+            .logo-text {
+                font-size: 19px;
+            }
+
+            .logo-icon {
+                width: 40px;
+                height: 40px;
+            }
+
+            .hero {
+                min-height: auto;
+                padding: 70px 0;
+            }
+
+            .hero-content h1 {
+                font-size: 42px;
+            }
+
+            .hero-content p {
+                font-size: 16px;
+            }
+
+            section {
+                padding: 55px 15px;
+            }
+
+            .section-title h2 {
+                font-size: 29px;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+
+            .updates {
+                grid-template-columns: 1fr;
+            }
+
+            .about-text h2 {
+                font-size: 30px;
+            }
+
+            .mcq-box {
+                padding: 22px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+
+    <div class="navbar">
+
+        <a href="#home" class="logo">
+
+            <div class="logo-icon">
+                VR
+            </div>
+
+            <div class="logo-text">
+                VR <span>Educator</span>
+            </div>
+
+        </a>
+
+        <div class="menu-btn" onclick="toggleMenu()">
+            ☰
+        </div>
+
+        <nav id="navMenu">
+
+            <a href="#home">Home</a>
+
+            <a href="#courses">Courses</a>
+
+            <a href="#mcqs">NORCET MCQ'S</a>
+
+            <a href="#updates">Updates</a>
+
+            <a href="#about">About</a>
+
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-container">
+
+        <div class="hero-content">
+
+            <h1>
+                Learn Better.<br>
+                <span>Score Higher.</span>
+            </h1>
+
+            <p>
+                Welcome to VR Educator — your learning platform for
+                B.Sc Nursing Notes, NORCET MCQ'S, Nursing Study Material
+                and important exam updates.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#courses" class="btn btn-primary">
+                    Explore Courses
+                </a>
+
+                <a href="#mcqs" class="btn btn-secondary">
+                    Practice MCQ'S
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <div class="hero-card">
+
+            <div class="hero-card-icon">
+                🎓
+            </div>
+
+            <h2>
+                VR Educator
+            </h2>
+
+            <p>
+                Your Smart Nursing Education Partner
+            </p>
+
+            <br>
+
+            <strong>
+                B.Sc Nursing • NORCET • MCQ'S
+            </strong>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- COURSES -->
+
+<section id="courses">
+
+    <div class="section-container">
+
+        <div class="section-title">
+
+            <h2>
+                Explore Learning
+            </h2>
+
+            <p>
+                Choose your study category
+            </p>
+
+        </div>
+
+
+        <div class="cards">
+
+
+            <!-- Nursing Notes -->
+
+            <div class="card">
+
+                <div class="card-icon">
+                    📚
+                </div>
+
+                <h3>
+                    Nursing Notes
+                </h3>
+
+                <p>
+                    Detailed and exam-oriented nursing notes
+                    for B.Sc Nursing students.
+                </p>
+
+                <a href="#" class="card-btn">
+                    View Notes
+                </a>
+
+            </div>
+
+
+            <!-- NORCET -->
+
+            <div class="card">
+
+                <div class="card-icon">
+                    📝
+                </div>
+
+                <h3>
+                    NORCET MCQ'S
+                </h3>
+
+                <p>
+                    Practice important NORCET MCQ'S and
+                    improve your exam preparation.
+                </p>
+
+                <a href="#mcqs" class="card-btn">
+                    Start MCQ'S
+                </a>
+
+            </div>
+
+
+            <!-- BSc Nursing -->
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🎓
+                </div>
+
+                <h3>
+                    B.Sc Nursing
+                </h3>
+
+                <p>
+                    Subject-wise study material for
+                    B.Sc Nursing students.
+                </p>
+
+                <a href="#" class="card-btn">
+                    Explore
+                </a>
+
+            </div>
+
+
+            <!-- Anatomy -->
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🫀
+                </div>
+
+                <h3>
+                    Anatomy & Physiology
+                </h3>
+
+                <p>
+                    Learn important anatomy and physiology
+                    concepts with easy explanations.
+                </p>
+
+                <a href="#" class="card-btn">
+                    Learn More
+                </a>
+
+            </div>
+
+
+            <!-- Psychology -->
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🧠
+                </div>
+
+                <h3>
+                    Psychology
+                </h3>
+
+                <p>
+                    Nursing psychology notes, concepts,
+                    theories and important questions.
+                </p>
+
+                <a href="#" class="card-btn">
+                    Explore
+                </a>
+
+            </div>
+
+
+            <!-- Community -->
+
+            <div class="card">
+
+                <div class="card-icon">
+                    🌍
+                </div>
+
+                <h3>
+                    Community Health
+                </h3>
+
+                <p>
+                    Important Community Health Nursing
+                    topics and exam notes.
+                </p>
+
+                <a href="#" class="card-btn">
+                    Explore
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- NORCET MCQ -->
+
+<section class="mcq-section" id="mcqs">
+
+    <div class="section-container">
+
+        <div class="section-title">
+
+            <h2>
+                NORCET MCQ'S
+            </h2>
+
+            <p>
+                Test your nursing knowledge
+            </p>
+
+        </div>
+
+
+        <div class="mcq-box">
+
+            <div class="question">
+
+                Q1. Which chamber of the heart pumps
+                oxygenated blood into the systemic circulation?
+
+            </div>
+
+
+            <div class="option">
+                A. Right Atrium
+            </div>
+
+            <div class="option">
+                B. Right Ventricle
+            </div>
+
+            <div class="option">
+                C. Left Atrium
+            </div>
+
+            <div class="option">
+                D. Left Ventricle
+            </div>
+
+
+            <p class="mcq-note">
+
+                💡 Practice more questions to improve
+                your NORCET preparation.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- UPDATES -->
+
+<section id="updates">
+
+    <div class="section-container">
+
+        <div class="section-title">
+
+            <h2>
+                Latest Updates
+            </h2>
+
+            <p>
+                Important educational updates
+            </p>
+
+        </div>
+
+
+        <div class="updates">
+
+            <div class="update">
+
+                <h3>
+                    📢 NORCET Updates
+                </h3>
+
+                <p>
+                    Get important NORCET exam notifications,
+                    dates and preparation updates.
+                </p>
+
+            </div>
+
+
+            <div class="update">
+
+                <h3>
+                    🎓 B.Sc Nursing Updates
+                </h3>
+
+                <p>
+                    Latest nursing education resources,
+                    notes and examination information.
+                </p>
+
+            </div>
+
+
+            <div class="update">
+
+                <h3>
+                    📝 New MCQ'S
+                </h3>
+
+                <p>
+                    New nursing MCQ'S will be added regularly
+                    for practice.
+                </p>
+
+            </div>
+
+
+            <div class="update">
+
+                <h3>
+                    📚 New Notes
+                </h3>
+
+                <p>
+                    New subject-wise nursing notes and
+                    revision material.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section id="about">
+
+    <div class="section-container">
+
+        <div class="about">
+
+            <div class="about-text">
+
+                <h2>
+                    About VR Educator
+                </h2>
+
+                <p>
+                    VR Educator is an educational platform
+                    created to make nursing education simple,
+                    accessible and exam-oriented.
+                </p>
+
+                <p>
+                    Our goal is to provide useful study material,
+                    Nursing Notes and NORCET MCQ'S for students
+                    preparing for nursing examinations.
+                </p>
+
+                <p>
+                    Learn. Practice. Revise. Succeed.
+                </p>
+
+            </div>
+
+
+            <div class="about-box">
+
+                <h3>
+                    VR Educator
+                </h3>
+
+                <p>
+                    Nursing Education Made Simple
+                </p>
+
+                <br>
+
+                <strong>
+                    B.Sc Nursing | NORCET | MCQ'S
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+    <div class="section-container">
+
+        <div class="section-title">
+
+            <h2>
+                Contact Us
+            </h2>
+
+            <p>
+                Have a question or suggestion?
+            </p>
+
+        </div>
+
+
+        <div class="contact-box">
+
+            <h3>
+                Get in Touch with VR Educator
+            </h3>
+
+            <p>
+                You can add your email, Instagram,
+                YouTube or Facebook links here.
+            </p>
+
+            <a href="mailto:your@email.com"
+               class="btn btn-primary">
+
+                Contact Us
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-logo">
+        VR <span>Educator</span>
+    </div>
+
+    <p>
+        Nursing Education • NORCET MCQ'S • Study Material
+    </p>
+
+    <div class="copyright">
+
+        © 2026 VR Educator. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+    function toggleMenu() {
+
+        const menu = document.getElementById("navMenu");
+
+        menu.classList.toggle("active");
+
+    }
+
+
+    // Close mobile menu after clicking a link
+
+    document.querySelectorAll("nav a").forEach(function(link) {
+
+        link.addEventListener("click", function() {
+
+            document
+                .getElementById("navMenu")
+                .classList.remove("active");
+
+        });
+
+    });
+
+</script>
+
+
+</body>
+</html>
